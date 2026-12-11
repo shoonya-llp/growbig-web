@@ -1,0 +1,13 @@
+{
+  "name": "growbig-online",
+  "version": "1.0.0",
+  "private": true,
+  "description": "growbig.online — Brand Identity, Websites & Social Reach",
+  "scripts": {
+    "build": "mkdir -p dist && cp index.html favicon.svg dist/ && cp -r assets dist/",
+    "start": "npx serve ."
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
