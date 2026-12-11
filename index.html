@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>growbig.online — Brand Identity, Websites &amp; Social Reach</title>
+  <meta name="description" content="End-to-end brand identity, website creation &amp; maintenance, and social media reach for modern brands." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            serif: ['"Instrument Serif"', 'serif'],
+          },
+          colors: {
+            canvas: '#FAFAFA',
+            ink: '#111111',
+            muted: '#666666',
+            hairline: '#E5E5E5',
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="antialiased selection:bg-ink selection:text-white">
+
+  <!-- Minimalist Sticky Navigation -->
+  <header class="sticky top-0 z-40 bg-canvas/90 backdrop-blur-md border-b border-hairline">
+    <div class="max-w-7xl mx-auto px-6 md:px-10 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3 group" aria-label="growbig.online home">
+        <svg class="w-7 h-7 text-ink transition-transform duration-300 group-hover:scale-105" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="2" y="2" width="28" height="28" rx="6" stroke="currentColor" stroke-width="2"/>
+          <path d="M10 22L22 10M22 10H13M22 10V19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="font-semibold tracking-tight text-lg text-ink">growbig<span class="text-muted font-normal">.online</span></span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-10 text-sm text-muted">
+        <a href="#services" class="hover:text-ink transition-colors">Services</a>
+        <a href="#process" class="hover:text-ink transition-colors">Process</a>
+        <a href="#contact" class="hover:text-ink transition-colors">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <button type="button" onclick="openProjectModal()" class="px-5 py-2.5 bg-ink text-white text-sm font-medium rounded-full hover:bg-neutral-800 transition-colors">
+          Start a Project
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Visual-First Hero -->
+    <section class="pt-14 pb-20 md:pt-20 md:pb-28 border-b border-hairline">
+      <div class="max-w-7xl mx-auto px-6 md:px-10">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-12 md:mb-16">
+          <div class="max-w-3xl">
+            <p class="text-xs uppercase tracking-[0.2em] text-muted mb-5">Digital Brand Studio</p>
+            <h1 class="text-5xl sm:text-6xl md:text-7xl font-medium tracking-[-0.03em] leading-[1.03] text-ink">
+              We build brands <span class="font-serif italic font-normal">online.</span>
+            </h1>
+          </div>
+          <div class="max-w-xs flex flex-col items-start gap-6">
+            <p class="text-base text-muted leading-relaxed">
+              Logo design, end-to-end websites, and social media reach under one roof.
+            </p>
+            <a href="#services" class="inline-flex items-center gap-2 text-sm font-medium text-ink border-b border-ink pb-1 hover:opacity-70 transition-opacity">
+              Explore Capabilities
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 3-Frame Editorial Photography Showcase -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-5">
+          <!-- Large Primary Frame -->
+          <div class="md:col-span-7 relative rounded-2xl overflow-hidden bg-neutral-200 aspect-[4/3] md:aspect-[16/11] img-frame group">
+            <img
+              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1400&q=85"
+              alt="Clean web design and digital architecture workspace"
+              class="w-full h-full object-cover"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent"></div>
+            <div class="absolute bottom-5 left-5 right-5 flex items-center justify-between text-white">
+              <span class="text-xs uppercase tracking-[0.16em] bg-black/40 backdrop-blur-md px-3.5 py-1.5 rounded-full">01 &mdash; Web &amp; Care</span>
+              <span class="text-xs text-white/85 hidden sm:inline">Design &bull; Build &bull; Maintenance</span>
+            </div>
+          </div>
+
+          <!-- Stacked Right Frames -->
+          <div class="md:col-span-5 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-1 gap-5">
+            <div class="relative rounded-2xl overflow-hidden bg-neutral-200 aspect-[16/10] img-frame group">
+              <img
+                src="https://images.unsplash.com/photo-1634942537034-2531766767d1?auto=format&fit=crop&w=1000&q=85"
+                alt="Minimalist brand identity and typography stationery"
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent"></div>
+              <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-white">
+                <span class="text-xs uppercase tracking-[0.16em] bg-black/40 backdrop-blur-md px-3.5 py-1.5 rounded-full">02 &mdash; Logo &amp; Identity</span>
+              </div>
+            </div>
+
+            <div class="relative rounded-2xl overflow-hidden bg-neutral-200 aspect-[16/10] img-frame group">
+              <img
+                src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=1000&q=85"
+                alt="Social media content creation and channel reach"
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent"></div>
+              <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between text-white">
+                <span class="text-xs uppercase tracking-[0.16em] bg-black/40 backdrop-blur-md px-3.5 py-1.5 rounded-full">03 &mdash; Social Reach</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Capabilities: Photo-First Cards -->
+    <section id="services" class="py-20 md:py-28 bg-white border-b border-hairline">
+      <div class="max-w-7xl mx-auto px-6 md:px-10">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-14">
+          <div>
+            <p class="text-xs uppercase tracking-[0.2em] text-muted mb-3">Capabilities</p>
+            <h2 class="text-3xl md:text-5xl font-medium tracking-[-0.02em] text-ink">
+              Three pillars. <span class="font-serif italic font-normal">Zero clutter.</span>
+            </h2>
+          </div>
+          <p class="text-sm text-muted">End-to-end execution from launch to daily growth.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+          <!-- Pillar 1: Logo & Brand Identity -->
+          <article class="group flex flex-col border border-hairline rounded-2xl overflow-hidden bg-canvas transition-colors hover:border-neutral-400">
+            <div class="aspect-[4/3] overflow-hidden bg-neutral-200 img-frame">
+              <img
+                src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=1000&q=85"
+                alt="Brand logo design and color palette guidelines"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="p-7 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="text-xs font-medium text-muted">01 / IDENTITY</span>
+                </div>
+                <h3 class="text-2xl font-medium tracking-tight text-ink mb-4">Logo &amp; Brand System</h3>
+                <div class="flex flex-wrap gap-2 mb-6">
+                  <span class="text-xs px-3 py-1 rounded-full bg-white border border-hairline text-ink">Primary Logo</span>
+                  <span class="text-xs px-3 py-1 rounded-full bg-white border border-hairline text-ink">Typography</span>
+                  <span class="text-xs px-3 py-1 rounded-full bg-white border border-hairline text-ink">Color System</span>
+                  <span class="text-xs px-3 py-1 rounded-full bg-white border border-hairline text-ink">Brand Kit</span>
+                </div>
+              </div>
+              <button
+                type="button"
+                onclick="openProjectModal('Logo & Brand Identity')"
+                class="w-full py-3 px-4 rounded-xl border border-ink text-sm font-medium text-ink hover:bg-ink hover:text-white transition-colors flex items-center justify-between"
+              >
+                <span>Select Service</span>
+                <span>&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Pillar 2: End-to-End Websites & Maintenance -->
+          <article class="group flex flex-col border border-hairline rounded-2xl overflow-hidden bg-canvas transition-colors hover:border-neutral-400">
+            <div class="aspect-[4/3] overflow-hidden bg-neutral-200 img-frame">
+              <img
+                src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=1000&q=85"
+                alt="Minimalist responsive website design on desktop screen"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="p-7 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="text-xs font-medium text-muted">02 / WEB</span>
+                </div>
+                <h3 class="text-2xl font-medium tracking-tight text-ink mb-4">Websites &amp; Maintenance</h3>
+                <div class="flex flex-wrap gap-2 mb-6">
+                  <span class="text-xs px-3 py-1 rounded-full bg-white border border-hairline text-ink">UI/UX Design</span>
+                  <span class="text-xs px-3 py-1 rounded-full bg-white border border-hairline text-ink">Development</span>
+                  <span class="text-xs px-3 py-1 rounded-full bg-white border border-hairline text-ink">Speed &amp; SEO</span>
+                  <span class="text-xs px-3 py-1 rounded-full bg-white border border-hairline text-ink">24/7 Care</span>
+                </div>
+              </div>
+              <button
+                type="button"
+                onclick="openProjectModal('Website Creation & Maintenance')"
+                class="w-full py-3 px-4 rounded-xl border border-ink text-sm font-medium text-ink hover:bg-ink hover:text-white transition-colors flex items-center justify-between"
+              >
+                <span>Select Service</span>
+                <span>&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Pillar 3: Social Media Reach -->
+          <article class="group flex flex-col border border-hairline rounded-2xl overflow-hidden bg-canvas transition-colors hover:border-neutral-400">
+            <div class="aspect-[4/3] overflow-hidden bg-neutral-200 img-frame">
+              <img
+                src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=85"
+                alt="Creator studio filming and social media management"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="p-7 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="text-xs font-medium text-muted">03 / REACH</span>
+                </div>
+                <h3 class="text-2xl font-medium tracking-tight text-ink mb-4">Social Media Reach</h3>
+                <div class="flex flex-wrap gap-2 mb-6">
+                  <span class="text-xs px-3 py-1 rounded-full bg-white border border-hairline text-ink">Instagram Reels</span>
+                  <span class="text-xs px-3 py-1 rounded-full bg-white border border-hairline text-ink">YouTube Growth</span>
+                  <span class="text-xs px-3 py-1 rounded-full bg-white border border-hairline text-ink">Content Editing</span>
+                  <span class="text-xs px-3 py-1 rounded-full bg-white border border-hairline text-ink">Analytics</span>
+                </div>
+              </div>
+              <button
+                type="button"
+                onclick="openProjectModal('Social Media Reach')"
+                class="w-full py-3 px-4 rounded-xl border border-ink text-sm font-medium text-ink hover:bg-ink hover:text-white transition-colors flex items-center justify-between"
+              >
+                <span>Select Service</span>
+                <span>&rarr;</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Studio Strip & 3-Step Process -->
+    <section id="process" class="py-20 md:py-28 bg-white border-b border-hairline">
+      <div class="max-w-7xl mx-auto px-6 md:px-10">
+        <!-- Wide Architectural Interlude Image -->
+        <div class="relative rounded-2xl overflow-hidden aspect-[21/9] mb-16 bg-neutral-200 img-frame">
+          <img
+            src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=85"
+            alt="Minimalist design studio workspace"
+            class="w-full h-full object-cover"
+          />
+          <div class="absolute inset-0 bg-black/25"></div>
+          <div class="absolute bottom-6 left-6 md:bottom-10 md:left-10 text-white max-w-lg">
+            <p class="text-xs uppercase tracking-[0.2em] text-white/80 mb-2">How We Work</p>
+            <h2 class="text-3xl md:text-4xl font-medium tracking-tight">
+              Simple process. <span class="font-serif italic font-normal">Consistent output.</span>
+            </h2>
+          </div>
+        </div>
+
+        <!-- Clean Horizontal 3-Step Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 border-t border-l border-hairline">
+          <div class="p-8 md:p-10 border-r border-b border-hairline">
+            <span class="text-xs font-medium tracking-widest text-muted block mb-6">STEP 01</span>
+            <h3 class="text-xl font-medium text-ink mb-2">Define</h3>
+            <p class="text-sm text-muted leading-relaxed">Brand positioning, logo craft, and visual direction.</p>
+          </div>
+          <div class="p-8 md:p-10 border-r border-b border-hairline">
+            <span class="text-xs font-medium tracking-widest text-muted block mb-6">STEP 02</span>
+            <h3 class="text-xl font-medium text-ink mb-2">Build</h3>
+            <p class="text-sm text-muted leading-relaxed">Fast website launch paired with ongoing security and updates.</p>
+          </div>
+          <div class="p-8 md:p-10 border-r border-b border-hairline">
+            <span class="text-xs font-medium tracking-widest text-muted block mb-6">STEP 03</span>
+            <h3 class="text-xl font-medium text-ink mb-2">Scale</h3>
+            <p class="text-sm text-muted leading-relaxed">Weekly Instagram and YouTube publishing built for organic reach.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Minimalist Contact & Inquiry Section -->
+    <section id="contact" class="py-20 md:py-28 bg-canvas">
+      <div class="max-w-7xl mx-auto px-6 md:px-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          <div class="lg:col-span-5">
+            <p class="text-xs uppercase tracking-[0.2em] text-muted mb-4">Start Here</p>
+            <h2 class="text-4xl md:text-5xl font-medium tracking-[-0.02em] text-ink mb-6">
+              Ready to grow <span class="font-serif italic font-normal">bigger?</span>
+            </h2>
+            <p class="text-base text-muted mb-8 max-w-sm">
+              Share your goals. We reply within 24 hours with a clear plan.
+            </p>
+
+            <div class="space-y-4 pt-6 border-t border-hairline text-sm">
+              <div>
+                <span class="text-muted block text-xs uppercase tracking-wider mb-1">Direct Email</span>
+                <a href="mailto:hello@growbig.online" class="font-medium text-ink hover:underline">hello@growbig.online</a>
+              </div>
+              <div>
+                <span class="text-muted block text-xs uppercase tracking-wider mb-1">Studio</span>
+                <span class="text-ink">Remote-First &bull; Serving Brands Worldwide</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 bg-white border border-hairline rounded-2xl p-7 md:p-10">
+            <form id="inlineInquiryForm" onsubmit="handleFormSubmit(event, 'inlineSuccess')" class="space-y-6">
+              <div>
+                <label class="block text-xs uppercase tracking-wider text-muted mb-3">What do you need?</label>
+                <div class="flex flex-wrap gap-2.5" id="inlineServicePills">
+                  <button type="button" onclick="togglePill(this)" class="service-pill active px-4 py-2 rounded-full text-xs font-medium border border-ink bg-ink text-white transition-colors">Full Brand Package</button>
+                  <button type="button" onclick="togglePill(this)" class="service-pill px-4 py-2 rounded-full text-xs font-medium border border-hairline bg-canvas text-ink hover:border-ink transition-colors">Logo &amp; Identity</button>
+                  <button type="button" onclick="togglePill(this)" class="service-pill px-4 py-2 rounded-full text-xs font-medium border border-hairline bg-canvas text-ink hover:border-ink transition-colors">Website &amp; Maintenance</button>
+                  <button type="button" onclick="togglePill(this)" class="service-pill px-4 py-2 rounded-full text-xs font-medium border border-hairline bg-canvas text-ink hover:border-ink transition-colors">Instagram &amp; YouTube</button>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="inlineName" class="block text-xs uppercase tracking-wider text-muted mb-2">Your Name</label>
+                  <input id="inlineName" type="text" required placeholder="Alex Morgan" class="w-full px-4 py-3 rounded-xl bg-canvas border border-hairline text-sm text-ink focus:outline-none focus:border-ink" />
+                </div>
+                <div>
+                  <label for="inlineEmail" class="block text-xs uppercase tracking-wider text-muted mb-2">Work Email</label>
+                  <input id="inlineEmail" type="email" required placeholder="alex@company.com" class="w-full px-4 py-3 rounded-xl bg-canvas border border-hairline text-sm text-ink focus:outline-none focus:border-ink" />
+                </div>
+              </div>
+
+              <div>
+                <label for="inlineNotes" class="block text-xs uppercase tracking-wider text-muted mb-2">Website or Social Handle (Optional)</label>
+                <input id="inlineNotes" type="text" placeholder="yourbrand.com or @yourhandle" class="w-full px-4 py-3 rounded-xl bg-canvas border border-hairline text-sm text-ink focus:outline-none focus:border-ink" />
+              </div>
+
+              <button type="submit" class="w-full py-3.5 px-6 bg-ink text-white text-sm font-medium rounded-xl hover:bg-neutral-800 transition-colors">
+                Send Inquiry
+              </button>
+
+              <p id="inlineSuccess" class="hidden text-sm text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-xl px-4 py-3">
+                Thank you. Your brief has been received by growbig.online.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimalist Footer -->
+  <footer class="bg-white border-t border-hairline py-10">
+    <div class="max-w-7xl mx-auto px-6 md:px-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted">
+      <div class="flex items-center gap-2.5 text-ink font-medium">
+        <span>growbig.online</span>
+        <span class="text-muted font-normal">&copy; 2026</span>
+      </div>
+      <div class="flex items-center gap-6">
+        <a href="#services" class="hover:text-ink transition-colors">Services</a>
+        <a href="#process" class="hover:text-ink transition-colors">Process</a>
+        <a href="mailto:hello@growbig.online" class="hover:text-ink transition-colors">hello@growbig.online</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Quick Project Modal -->
+  <div id="projectModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/50 backdrop-blur-sm p-4" onclick="closeModalOnBackdrop(event, 'projectModal')">
+    <div class="bg-white border border-hairline rounded-2xl max-w-lg w-full p-7 md:p-8 shadow-xl">
+      <div class="flex items-center justify-between mb-6">
+        <div>
+          <span class="text-xs uppercase tracking-[0.18em] text-muted block mb-1">growbig.online</span>
+          <h3 class="text-2xl font-medium text-ink">Start a Project</h3>
+        </div>
+        <button type="button" onclick="closeModal('projectModal')" class="w-9 h-9 rounded-full border border-hairline flex items-center justify-center text-muted hover:text-ink" aria-label="Close modal">&times;</button>
+      </div>
+
+      <form onsubmit="handleFormSubmit(event, 'modalSuccess')" class="space-y-5">
+        <div>
+          <label for="modalService" class="block text-xs uppercase tracking-wider text-muted mb-2">Selected Service</label>
+          <select id="modalService" class="w-full px-4 py-3 rounded-xl bg-canvas border border-hairline text-sm text-ink focus:outline-none focus:border-ink">
+            <option value="Full Brand Package">Full Brand Package (Logo + Web + Social)</option>
+            <option value="Logo & Brand Identity">Logo &amp; Brand Identity</option>
+            <option value="Website Creation & Maintenance">Website Creation &amp; Maintenance</option>
+            <option value="Social Media Reach">Social Media Reach (Instagram &amp; YouTube)</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="modalName" class="block text-xs uppercase tracking-wider text-muted mb-2">Name</label>
+          <input id="modalName" type="text" required placeholder="Your name" class="w-full px-4 py-3 rounded-xl bg-canvas border border-hairline text-sm text-ink focus:outline-none focus:border-ink" />
+        </div>
+
+        <div>
+          <label for="modalEmail" class="block text-xs uppercase tracking-wider text-muted mb-2">Email</label>
+          <input id="modalEmail" type="email" required placeholder="you@brand.com" class="w-full px-4 py-3 rounded-xl bg-canvas border border-hairline text-sm text-ink focus:outline-none focus:border-ink" />
+        </div>
+
+        <button type="submit" class="w-full py-3.5 px-6 bg-ink text-white text-sm font-medium rounded-xl hover:bg-neutral-800 transition-colors">
+          Request Proposal
+        </button>
+
+        <p id="modalSuccess" class="hidden text-sm text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-xl px-4 py-3">
+          Received! We will reach out shortly.
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
